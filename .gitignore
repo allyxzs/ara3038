@@ -1,0 +1,20 @@
+# ARA 3038 — Myth Chronicler · Creatures
+# Local-first single-file agent: ignore OS, editor, and tooling noise.
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+node_modules/
+coverage/
+*.log
+npm-debug.log*
+.env
+.env.local
+tmp/
+*.tmp
+*.bak
